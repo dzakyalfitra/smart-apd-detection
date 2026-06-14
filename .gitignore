@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+*.so
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arduino build artifacts
+*.elf
+*.hex
+*.o
+
+# Archives (original distribution files, keep in local backup only)
+*.rar
+*.zip
+*.7z
+
+# Model weights (large binary files)
+# best.pt is tracked since it's required to run inference
+# but you can uncomment below if you want to exclude it:
+# *.pt
+
+# OS
+Thumbs.db
+.DS_Store
